@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-24T19:54:49 IST" name="Surefire suite" finished-at="2025-10-24T19:54:49 IST" duration-ms="387">
+    <groups>
+    </groups>
+    <test started-at="2025-10-24T19:54:49 IST" name="Surefire test" finished-at="2025-10-24T19:54:49 IST" duration-ms="387">
+      <class name="com.example.test.MyCvTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.test.MyCvTest@6e38921c]" started-at="2025-10-24T19:54:49 IST" name="setUp" finished-at="2025-10-24T19:54:49 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="printCvBeautified()[pri:0, instance:com.example.test.MyCvTest@6e38921c]" started-at="2025-10-24T19:54:49 IST" name="printCvBeautified" finished-at="2025-10-24T19:54:49 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printCvBeautified -->
+        <test-method is-config="true" signature="validateFields()[pri:0, instance:com.example.test.MyCvTest@6e38921c]" started-at="2025-10-24T19:54:49 IST" name="validateFields" finished-at="2025-10-24T19:54:49 IST" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateFields -->
+      </class> <!-- com.example.test.MyCvTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
